@@ -1,8 +1,8 @@
 package main
 
 import (
-	"github/arifidris/payments/internal/platform/config"
-	"github/arifidris/payments/internal/platform/logging"
+	"github.com/arifidris1103/payments/internal/platform/config"
+	"github.com/arifidris1103/payments/internal/platform/logging"
 	"log/slog"
 	"time"
 )

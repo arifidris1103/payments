@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github/arifidris/payments/internal/platform/apperr"
+	"github.com/arifidris1103/payments/internal/platform/apperr"
 	"log/slog"
 	"net/http"
 )

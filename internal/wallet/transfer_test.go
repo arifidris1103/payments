@@ -2,7 +2,7 @@ package wallet_test
 
 import (
 	"errors"
-	"github/arifidris/payments/internal/wallet"
+	"github.com/arifidris1103/payments/internal/wallet"
 	"math/rand/v2"
 	"sync"
 	"testing"

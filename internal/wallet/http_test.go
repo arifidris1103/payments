@@ -3,8 +3,8 @@ package wallet_test
 import (
 	"encoding/json"
 	"fmt"
-	"github/arifidris/payments/internal/platform/idempotency"
-	"github/arifidris/payments/internal/wallet"
+	"github.com/arifidris1103/payments/internal/platform/idempotency"
+	"github.com/arifidris1103/payments/internal/wallet"
 	"net/http"
 	"net/http/httptest"
 	"slices"

@@ -3,8 +3,8 @@ package wallet
 import (
 	"context"
 	"fmt"
-	"github/arifidris/payments/internal/platform/postgres"
-	"github/arifidris/payments/internal/wallet/walletdb"
+	"github.com/arifidris1103/payments/internal/platform/postgres"
+	"github.com/arifidris1103/payments/internal/wallet/walletdb"
 
 	"github.com/jackc/pgx/v5"
 

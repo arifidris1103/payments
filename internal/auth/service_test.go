@@ -3,9 +3,9 @@ package auth_test
 import (
 	"crypto/ed25519"
 	"errors"
-	"github/arifidris/payments/internal/auth"
-	"github/arifidris/payments/internal/platform/authn"
-	"github/arifidris/payments/internal/platform/postgres"
+	"github.com/arifidris1103/payments/internal/auth"
+	"github.com/arifidris1103/payments/internal/platform/authn"
+	"github.com/arifidris1103/payments/internal/platform/postgres"
 	"os"
 	"strings"
 	"testing"

@@ -1,4 +1,4 @@
-module github/arifidris/payments
+module github.com/arifidris1103/payments
 
 go 1.27.4
 

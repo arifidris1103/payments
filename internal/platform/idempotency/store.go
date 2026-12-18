@@ -5,7 +5,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"github/arifidris/payments/internal/platform/postgres"
+	"github.com/arifidris1103/payments/internal/platform/postgres"
 	"log/slog"
 	"time"
 

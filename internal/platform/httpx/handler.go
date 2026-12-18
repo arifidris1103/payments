@@ -1,7 +1,7 @@
 package httpx
 
 import (
-	"github/arifidris/payments/internal/platform/apperr"
+	"github.com/arifidris1103/payments/internal/platform/apperr"
 	"net/http"
 	"strconv"
 )

@@ -2,8 +2,8 @@ package wallet_test
 
 import (
 	"errors"
-	"github/arifidris/payments/internal/platform/postgres"
-	"github/arifidris/payments/internal/wallet"
+	"github.com/arifidris1103/payments/internal/platform/postgres"
+	"github.com/arifidris1103/payments/internal/wallet"
 	"os"
 	"testing"
 

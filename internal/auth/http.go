@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"time"
 
-	"github/arifidris/payments/internal/platform/authn"
-	"github/arifidris/payments/internal/platform/httpx"
+	"github.com/arifidris1103/payments/internal/platform/authn"
+	"github.com/arifidris1103/payments/internal/platform/httpx"
 
 	"github.com/google/uuid"
 )

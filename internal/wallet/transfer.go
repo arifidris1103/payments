@@ -4,8 +4,8 @@ import (
 	"bytes"
 	"context"
 	"fmt"
-	"github/arifidris/payments/internal/platform/apperr"
-	"github/arifidris/payments/internal/wallet/walletdb"
+	"github.com/arifidris1103/payments/internal/platform/apperr"
+	"github.com/arifidris1103/payments/internal/wallet/walletdb"
 
 	"github.com/google/uuid"
 )

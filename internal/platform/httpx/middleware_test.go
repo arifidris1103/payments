@@ -3,8 +3,8 @@ package httpx_test
 import (
 	"bytes"
 	"encoding/json"
-	"github/arifidris/payments/internal/platform/httpx"
-	"github/arifidris/payments/internal/platform/logging"
+	"github.com/arifidris1103/payments/internal/platform/httpx"
+	"github.com/arifidris1103/payments/internal/platform/logging"
 	"log/slog"
 	"net/http"
 	"net/http/httptest"

@@ -5,7 +5,7 @@ import (
 	"encoding/base64"
 	"errors"
 	"fmt"
-	"github/arifidris/payments/internal/platform/apperr"
+	"github.com/arifidris1103/payments/internal/platform/apperr"
 	"regexp"
 	"strconv"
 	"time"

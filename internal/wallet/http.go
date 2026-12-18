@@ -1,8 +1,8 @@
 package wallet
 
 import (
-	"github/arifidris/payments/internal/platform/httpx"
-	"github/arifidris/payments/internal/platform/idempotency"
+	"github.com/arifidris1103/payments/internal/platform/httpx"
+	"github.com/arifidris1103/payments/internal/platform/idempotency"
 	"net/http"
 	"time"
 

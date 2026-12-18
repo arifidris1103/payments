@@ -1,7 +1,7 @@
 package auth_test
 
 import (
-	"github/arifidris/payments/internal/auth"
+	"github.com/arifidris1103/payments/internal/auth"
 	"strings"
 	"testing"
 )

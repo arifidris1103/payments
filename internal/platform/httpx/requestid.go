@@ -3,7 +3,7 @@ package httpx
 import (
 	"context"
 	"crypto/rand"
-	"github/arifidris/payments/internal/platform/logging"
+	"github.com/arifidris1103/payments/internal/platform/logging"
 	"log/slog"
 	"net/http"
 )

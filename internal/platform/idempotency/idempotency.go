@@ -8,7 +8,7 @@ import (
 	"crypto/sha256"
 	"encoding/json"
 	"fmt"
-	"github/arifidris/payments/internal/platform/httpx"
+	"github.com/arifidris1103/payments/internal/platform/httpx"
 	"net/http"
 )
 

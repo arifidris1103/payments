@@ -11,7 +11,7 @@ import (
 	"os"
 	"time"
 
-	"github/arifidris/payments/internal/platform/authn"
+	"github.com/arifidris1103/payments/internal/platform/authn"
 
 	"github.com/golang-jwt/jwt/v5"
 	"github.com/google/uuid"

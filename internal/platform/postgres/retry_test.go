@@ -3,7 +3,7 @@ package postgres_test
 import (
 	"errors"
 	"fmt"
-	"github/arifidris/payments/internal/platform/postgres"
+	"github.com/arifidris1103/payments/internal/platform/postgres"
 	"slices"
 	"testing"
 

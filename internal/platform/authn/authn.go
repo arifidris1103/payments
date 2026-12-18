@@ -14,9 +14,9 @@ import (
 	"strings"
 	"time"
 
-	"github/arifidris/payments/internal/platform/apperr"
-	"github/arifidris/payments/internal/platform/httpx"
-	"github/arifidris/payments/internal/platform/logging"
+	"github.com/arifidris1103/payments/internal/platform/apperr"
+	"github.com/arifidris1103/payments/internal/platform/httpx"
+	"github.com/arifidris1103/payments/internal/platform/logging"
 
 	"github.com/golang-jwt/jwt/v5"
 	"github.com/google/uuid"
