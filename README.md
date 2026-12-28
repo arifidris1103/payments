@@ -144,17 +144,7 @@ internal/platform/    shared code: config, logging, HTTP, gRPC, idempotency, Pos
 ```
  
 The database code in `walletdb` and `authdb` is generated from the SQL queries by [sqlc](https://sqlc.dev), and the gRPC code from the `.proto` file by [buf](https://buf.build). To regenerate both, run `make generate`.
- 
-## Planned
- 
-- [ ] Check access tokens in the wallet's HTTP API
-- [ ] Only let users see and move money in their own wallets
-- [ ] A first service that calls the wallet over gRPC
-- [ ] Events between services with NATS JetStream
-- [ ] Tests on every push with GitHub Actions
-- [ ] QR code payments to merchants
-- [ ] Fraud scoring with my [fraud_detection](https://github.com/arifidris1103/fraud_detection) service
- 
+  
 ## Tech stack
  
 Go, gRPC, Protocol Buffers, PostgreSQL, Redis, sqlc, pgx, Docker
